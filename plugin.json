@@ -1,0 +1,11 @@
+{
+  "id": "pelican-greenery-theme",
+  "name": "Greenery Theme",
+  "author": "tomatexyz",
+  "version": "1.0.0",
+  "description": "A flat, square, dark green theme.",
+  "category": "theme",
+  "url": "https://github.com/tomate-xyz/pelican-greenery-theme",
+  "namespace": "tomatexyz\\GreeneryTheme",
+  "class": "GreeneryThemePlugin"
+}
